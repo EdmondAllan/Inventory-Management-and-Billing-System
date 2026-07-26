@@ -1,0 +1,14 @@
+Inventory & Billing System:
+    Streamlit
+    FastAPI
+    SQLite
+    SQLAlchemy
+
+Functions:
+    Product Management
+    Inventory Tracking
+    Billing 
+    Invoice generation
+    Sales History
+    Dashboard
+    
